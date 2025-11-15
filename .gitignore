@@ -1,0 +1,47 @@
+# ================================
+# Maven / Java project .gitignore
+# ================================
+
+# Maven target directory
+/target/
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# macOS system files
+.DS_Store
+
+# Linux temporary files
+*~
+*.swp
+*.swo
+
+# Java crash logs
+hs_err_pid*
+replay_pid*
+
+# Temporary/backup files
+*.tmp
+*.bak
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# Ignore local environment configs
+.env
